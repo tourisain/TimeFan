@@ -35,7 +35,7 @@
 
 ## 许可
 
-提交 PR 即表示你同意将本次贡献按本项目的 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权。本项目仅限非商业使用，商业使用须事先取得作者许可。
+提交 PR 即表示你同意将本次贡献按本项目的 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE) 授权。本项目仅限非商业使用，商业使用须事先取得作者许可。
 
 ## 安全问题
 

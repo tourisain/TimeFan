@@ -1,6 +1,6 @@
 # 第三方声明
 
-本项目自身的源代码以 [LICENSE](LICENSE) 中的 PolyForm Noncommercial License 1.0.0 授权。以下第三方作品仍适用其原有许可证，不因本项目许可而改变。
+本项目自身的源代码以 [LICENSE](LICENSE) 中的 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) 授权。以下第三方作品仍适用其原有许可证，不因本项目许可而改变。
 
 ## AndroidLiquidGlass（Backdrop）
 

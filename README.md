@@ -4,7 +4,7 @@
 
 ![TimeFan banner](docs/banner.png)
 
-[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-111111)](LICENSE)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-111111)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/tourisain/TimeFan?color=111111)](https://github.com/tourisain/TimeFan/releases/latest)
 ![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 ![Language](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
@@ -145,18 +145,19 @@ version.properties           当前发行版本
 
 ## 许可证
 
-本项目**源代码**采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。这是一项「源码可用」许可证，**并非 OSI 认可的开源许可证**。
+本项目**源代码**采用 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）](LICENSE)：
 
-- 可以出于非商业目的自由学习、研究、修改、二次开发和再分发；
-- **禁止任何商业使用**；商业使用必须事先取得作者的书面许可；
-- 再分发或发布修改版本时，须保留本许可证及原有的版权与署名声明。
+- **署名**：再分发或修改时须保留作者署名（tourisain）与许可链接，并说明是否做过修改；
+- **非商业**：不得将本项目用于商业目的；商业使用必须事先取得作者的书面许可；
+- **相同方式共享**：基于本项目创作的派生作品须以相同的 CC BY-NC-SA 4.0 许可发布。
+
+该许可证不是 OSI 认可的软件开源许可证。
 
 商业授权请联系作者：tourisain <tourisain@163.com>。
 
 Copyright © 2026 tourisain
 
-本仓库不包含发布签名密钥（`*.jks`、`keystore.properties`）与构建产物；APK 仅通过 Releases 提供。第三方组件、字体与录音仍遵循各自原有的许可证。
-
+本仓库不包含发布签名密钥（`*.jks`、`keystore.properties`、`local.properties`）与构建产物；APK 仅通过 Releases 提供。第三方组件、字体与素材仍遵循各自原有的许可证。
 ## 参与贡献
 
 欢迎通过 [Issues](https://github.com/tourisain/TimeFan/issues) 反馈问题或提出建议，也欢迎提交 Pull Request。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)；安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。
