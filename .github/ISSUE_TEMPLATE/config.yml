@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 报告安全问题 / Security issue
+    url: mailto:tourisain@163.com
+    about: 请勿公开披露安全漏洞，通过邮件私下报告。
